@@ -1,0 +1,880 @@
+{
+  "source_images_total": 190,
+  "duplicates_total": 2,
+  "near_duplicates_total": 0,
+  "sensitive_total": 0,
+  "rights_concern_total": 166,
+  "selected_total": 18,
+  "referenced_total": 18,
+  "hero": [
+    7
+  ],
+  "features": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "gallery": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    177,
+    178,
+    179,
+    180,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188
+  ],
+  "product_package": [],
+  "excluded_with_reason": [
+    {
+      "id": "SRC-0187",
+      "file": "FB_IMG_1787642018963.jpg",
+      "reason": "Byte-identical duplicate; excluded in favour of one retained representative."
+    },
+    {
+      "id": "SRC-0189",
+      "file": "FB_IMG_1787642098486.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0190",
+      "file": "FB_IMG_1787642101168.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0191",
+      "file": "FB_IMG_1787642103900.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0192",
+      "file": "FB_IMG_1787642107107.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0193",
+      "file": "FB_IMG_1787642110659.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0194",
+      "file": "FB_IMG_1787642369796.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0195",
+      "file": "FB_IMG_1787642372413.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0196",
+      "file": "FB_IMG_1787642374807.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0197",
+      "file": "FB_IMG_1787642377339.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0198",
+      "file": "FB_IMG_1787642379551.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0199",
+      "file": "FB_IMG_1787642382230.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0200",
+      "file": "FB_IMG_1787642384733.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0201",
+      "file": "FB_IMG_1787642387221.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0202",
+      "file": "FB_IMG_1787642389665.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0203",
+      "file": "FB_IMG_1787642392547.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0204",
+      "file": "FB_IMG_1787642398568.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0205",
+      "file": "FB_IMG_1787642400921.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0206",
+      "file": "FB_IMG_1787642403225.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0207",
+      "file": "FB_IMG_1787642406014.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0208",
+      "file": "FB_IMG_1787642408301.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0209",
+      "file": "FB_IMG_1787642410424.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0210",
+      "file": "FB_IMG_1787642412627.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0211",
+      "file": "FB_IMG_1787642415324.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0212",
+      "file": "FB_IMG_1787642417349.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0213",
+      "file": "FB_IMG_1787642419660.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0214",
+      "file": "FB_IMG_1787642421656.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0215",
+      "file": "FB_IMG_1787642423985.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0216",
+      "file": "FB_IMG_1787642426371.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0217",
+      "file": "FB_IMG_1787642428443.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0218",
+      "file": "FB_IMG_1787642430605.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0219",
+      "file": "FB_IMG_1787642432823.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0220",
+      "file": "FB_IMG_1787642436132.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0221",
+      "file": "FB_IMG_1787642438664.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0222",
+      "file": "FB_IMG_1787642440475.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0223",
+      "file": "FB_IMG_1787642443796.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0224",
+      "file": "FB_IMG_1787642445457.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0225",
+      "file": "FB_IMG_1787642447375.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0226",
+      "file": "FB_IMG_1787642449479.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0227",
+      "file": "FB_IMG_1787642451590.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0228",
+      "file": "FB_IMG_1787642453717.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0229",
+      "file": "FB_IMG_1787642455837.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0230",
+      "file": "FB_IMG_1787642457850.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0231",
+      "file": "FB_IMG_1787642460168.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0232",
+      "file": "FB_IMG_1787642461941.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0233",
+      "file": "FB_IMG_1787642464045.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0234",
+      "file": "FB_IMG_1787642480859.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0235",
+      "file": "FB_IMG_1787642483234.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0236",
+      "file": "FB_IMG_1787642485488.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0237",
+      "file": "FB_IMG_1787642487428.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0238",
+      "file": "FB_IMG_1787642489422.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0239",
+      "file": "FB_IMG_1787642491703.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0240",
+      "file": "FB_IMG_1787642494004.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0241",
+      "file": "FB_IMG_1787642496194.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0242",
+      "file": "FB_IMG_1787642498248.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0243",
+      "file": "FB_IMG_1787642500478.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0244",
+      "file": "FB_IMG_1787642502924.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0245",
+      "file": "FB_IMG_1787642504925.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0246",
+      "file": "FB_IMG_1787642507264.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0247",
+      "file": "FB_IMG_1787642513313.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0248",
+      "file": "FB_IMG_1787642515535.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0249",
+      "file": "FB_IMG_1787642517481.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0250",
+      "file": "FB_IMG_1787642519588.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0251",
+      "file": "FB_IMG_1787642521827.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0252",
+      "file": "FB_IMG_1787642523808.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0253",
+      "file": "FB_IMG_1787642525910.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0254",
+      "file": "FB_IMG_1787642528027.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0255",
+      "file": "FB_IMG_1787642530094.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0256",
+      "file": "FB_IMG_1787642532515.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0257",
+      "file": "FB_IMG_1787642534448.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0258",
+      "file": "FB_IMG_1787642536671.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0259",
+      "file": "FB_IMG_1787642545296.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0260",
+      "file": "FB_IMG_1787642547015.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0261",
+      "file": "FB_IMG_1787642549636.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0262",
+      "file": "FB_IMG_1787642551613.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0263",
+      "file": "FB_IMG_1787642554062.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0264",
+      "file": "FB_IMG_1787642556082.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0265",
+      "file": "FB_IMG_1787642558039.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0266",
+      "file": "FB_IMG_1787642559974.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0267",
+      "file": "FB_IMG_1787642561990.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0268",
+      "file": "FB_IMG_1787642604025.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0269",
+      "file": "FB_IMG_1787642606689.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0270",
+      "file": "FB_IMG_1787642608910.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0271",
+      "file": "FB_IMG_1787642610871.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0272",
+      "file": "FB_IMG_1787642613137.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0273",
+      "file": "FB_IMG_1787642615090.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0274",
+      "file": "FB_IMG_1787642617164.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0275",
+      "file": "FB_IMG_1787642619145.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0276",
+      "file": "FB_IMG_1787642621179.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0277",
+      "file": "FB_IMG_1787642623224.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0278",
+      "file": "FB_IMG_1787642625215.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0279",
+      "file": "FB_IMG_1787642627191.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0280",
+      "file": "FB_IMG_1787642629373.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0281",
+      "file": "FB_IMG_1787642631350.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0282",
+      "file": "FB_IMG_1787642633487.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0283",
+      "file": "FB_IMG_1787642635377.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0284",
+      "file": "FB_IMG_1787642637385.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0285",
+      "file": "FB_IMG_1787642639328.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0286",
+      "file": "FB_IMG_1787642640997.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0287",
+      "file": "FB_IMG_1787642642918.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0288",
+      "file": "FB_IMG_1787642644969.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0289",
+      "file": "FB_IMG_1787642646944.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0290",
+      "file": "FB_IMG_1787642648730.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0291",
+      "file": "FB_IMG_1787642650471.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0292",
+      "file": "FB_IMG_1787642652426.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0293",
+      "file": "FB_IMG_1787642654248.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0294",
+      "file": "FB_IMG_1787642656161.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0295",
+      "file": "FB_IMG_1787642657877.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0296",
+      "file": "FB_IMG_1787642662850.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0297",
+      "file": "FB_IMG_1787642665534.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0298",
+      "file": "FB_IMG_1787642668297.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0299",
+      "file": "FB_IMG_1787642671365.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0300",
+      "file": "FB_IMG_1787642673603.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0301",
+      "file": "FB_IMG_1787642676196.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0302",
+      "file": "FB_IMG_1787642678290.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0303",
+      "file": "FB_IMG_1787642680358.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0304",
+      "file": "FB_IMG_1787642682492.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0305",
+      "file": "FB_IMG_1787642684661.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0306",
+      "file": "FB_IMG_1787642688025.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0307",
+      "file": "FB_IMG_1787642690195.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0308",
+      "file": "FB_IMG_1787642692279.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0309",
+      "file": "FB_IMG_1787642698684.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0310",
+      "file": "FB_IMG_1787642701736.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0311",
+      "file": "FB_IMG_1787642704289.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0312",
+      "file": "FB_IMG_1787642706583.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0313",
+      "file": "FB_IMG_1787642708546.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0314",
+      "file": "FB_IMG_1787642710567.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0315",
+      "file": "FB_IMG_1787642712436.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0316",
+      "file": "FB_IMG_1787642714496.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0317",
+      "file": "FB_IMG_1787642716628.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0318",
+      "file": "FB_IMG_1787642719112.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0319",
+      "file": "FB_IMG_1787642721118.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0320",
+      "file": "FB_IMG_1787642723312.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0321",
+      "file": "FB_IMG_1787642726256.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0322",
+      "file": "FB_IMG_1787642728215.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0323",
+      "file": "FB_IMG_1787642731327.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0324",
+      "file": "FB_IMG_1787642733286.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0325",
+      "file": "FB_IMG_1787642736160.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0326",
+      "file": "FB_IMG_1787642738253.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0327",
+      "file": "FB_IMG_1787642741974.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0328",
+      "file": "FB_IMG_1787642744959.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0329",
+      "file": "FB_IMG_1787642747027.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0330",
+      "file": "FB_IMG_1787642749017.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0331",
+      "file": "FB_IMG_1787642761332.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0332",
+      "file": "FB_IMG_1787642764173.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0333",
+      "file": "FB_IMG_1787642766137.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0334",
+      "file": "FB_IMG_1787642770424.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0335",
+      "file": "FB_IMG_1787642772272.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0336",
+      "file": "FB_IMG_1787642774309.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0337",
+      "file": "FB_IMG_1787642776461.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0338",
+      "file": "FB_IMG_1787642778433.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0339",
+      "file": "FB_IMG_1787642780409.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0340",
+      "file": "FB_IMG_1787642782463.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0341",
+      "file": "FB_IMG_1787642785047.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0342",
+      "file": "FB_IMG_1787642786996.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0343",
+      "file": "FB_IMG_1787642789305.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0344",
+      "file": "FB_IMG_1787642791377.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0345",
+      "file": "FB_IMG_1787642793404.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0346",
+      "file": "FB_IMG_1787642795522.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0347",
+      "file": "FB_IMG_1787642797570.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0348",
+      "file": "FB_IMG_1787642799423.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0349",
+      "file": "FB_IMG_1787642801561.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0350",
+      "file": "FB_IMG_1787642804292.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0351",
+      "file": "FB_IMG_1787642806816.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0352",
+      "file": "FB_IMG_1787642808538.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0353",
+      "file": "FB_IMG_1787642810573.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0354",
+      "file": "FB_IMG_1787642812599.jpg",
+      "reason": "Unmapped vehicle photo and/or visible third-party marketplace mark; not published as Romeo-owned inventory."
+    },
+    {
+      "id": "SRC-0359",
+      "file": "FB_IMG_1787642862290.jpg",
+      "reason": "Byte-identical duplicate; excluded in favour of one retained representative."
+    }
+  ]
+}
