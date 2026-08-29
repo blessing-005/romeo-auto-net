@@ -1,29 +1,42 @@
-# Romeo Auto Net — Live Supabase state
+# Romeo Auto Net — Live backend state
 
-This package is wired to the existing Romeo Auto Net Supabase project.
+This package is wired to the existing Romeo Auto Net backend.
 
 Implemented live application areas:
 
-- profiles / role-based staff authorization
-- vehicles / preview-stock separation
+- profiles and role-based staff authorization
+- vehicles / removable preview-stock separation
 - vehicle images and features
 - enquiries, finance enquiries and trade-in enquiries
-- favourites schema
-- staff_access with admin-only RLS management
-- site_settings for preview inventory and auctions
-- auctions, auction lots, auction bids and identity-free bid feed
-- vehicle-images Storage bucket
-- RLS-backed inventory and staff controls
-- anti-sniping auction bid validation/update triggers
+- favourites
+- staff access management
+- marketplace settings
+- auctions, auction lots, auction bids and identity-free public bid feed
+- persistent audit logs and staff notifications
+- notification preferences / reads
+- homepage banners
+- News & Guides content
+- vehicle image storage
+- RLS-backed customer/staff access controls
+- server-authoritative auction bid validation and anti-sniping rules
+- realtime publication for 16 operational tables used by marketplace/admin live updates
 
-At final package build, the live database was verified with:
+Verified immediately before final packaging on 2026-08-29:
 
-- 50 published preview vehicles
+- 50 published removable preview vehicles
 - model-year range 2015–2026
 - 2 published preview auction events
 - 12 auction lots
-- 2 authorised administrator email records
-- protected owner administrator enabled
-- Supabase security advisor: zero findings after the auction/staff security hardening migration
+- 0 preview/test bids retained
+- total auction lot bid count: 0
+- 2 authorised staff records
+- realtime publication: 16 operational tables
+- production build: PASS
+- automated QA: PASS, 47 checks, 0 errors
+- image integrity: PASS, 155 files, 0 corrupt
+
+The test bids used during functional auction validation were removed before packaging, so bid activity begins at zero and can only increase through actual accepted bid records.
+
+Security advisor note: the database/RLS hardening is intact. The current project-level advisor has one Auth best-practice warning: leaked-password protection is disabled in the authentication configuration. This is an account-security setting, not an exposed privileged frontend key or an RLS failure.
 
 Do not recreate or reseed the live backend during GitHub Pages deployment.

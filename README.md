@@ -1,68 +1,74 @@
-# ROMEO AUTO NET — 2026 Marketplace / PWA
+# ROMEO AUTO NET — 2026 Marketplace / PWA / Dealer Operating Console
 
-Production-review build for the existing `romeo-auto-net` GitHub repository. The public marketplace is mobile-first and installable as a standalone PWA, with live Supabase inventory and a secure staff control centre.
+Final production-review package for the existing `romeo-auto-net` repository. The public marketplace is mobile-first and installable as a Romeo-branded standalone PWA. The staff side is a responsive dealership operating console with live inventory, auctions, enquiries, staff controls, reports, audit history, notifications and content management.
 
-## Current review configuration
+## Current live review state
 
-- Live Supabase inventory is the primary online data source.
-- Review inventory is marked internally with `demo_seed` and can be hidden from the staff Settings page when real Romeo stock is ready.
-- Preview auctions demonstrate the auction product flow. They are not a substitute for approved commercial auction terms, bidder verification or payment rules.
-- Review pages intentionally use `noindex,nofollow`.
+- 50 published removable preview vehicles, model years 2015–2026
+- 2 published auction events / 12 lots
+- 0 retained preview/test bids before final packaging
+- 16 operational tables enabled for realtime publication
+- review pages intentionally use `noindex,nofollow`
 
-## Marketplace
+## Public product
 
-- Browse/search/filter/sort vehicles
-- Vehicle details and galleries
-- Saved/favourite cars
-- Compare up to three vehicles
-- Finance estimator + finance enquiry
-- Sell / trade-in enquiry
-- Romeo Auctions with authenticated preview bidding and anti-sniping database rules
-- Ask Romeo inventory-aware assistant
-- Customer account for preview auction participation
-- Android/iPhone installable PWA with Romeo icons and standalone display
+- vehicle browse/search/filter/sort
+- vehicle detail/gallery
+- favourites and compare
+- vehicle-linked finance calculator and enquiry
+- sell/trade-in enquiry
+- authenticated live auctions
+- Ask Romeo inventory-aware conversational guidance
+- customer account
+- FAQ and News & Guides
+- installable Android/iPhone/desktop-style PWA with Romeo icons and standalone display
 
-## Secure staff control
+## Staff operating console
 
 Open `admin.html`.
 
-Authorised staff can manage:
+- collapsible icon-first sidebar
+- live KPIs and charts
+- global search
+- inventory CRUD and image management
+- auction/lot management
+- customer, finance and trade-in enquiries
+- authorised staff access and roles
+- News & Guides management
+- banner management
+- persistent audit log
+- live notifications and notification preferences
+- profile initials / optional profile image
+- media capacity meter and warnings
+- branded PDF reports
+- CSV, JSON and Excel-compatible exports
 
-- dashboard and live Johannesburg date/time
-- live inventory CRUD
-- price, mileage, status and publishing
-- vehicle photos, ordering and cover image
-- auctions and lots
-- customer enquiries
-- authorised staff emails and editor/admin roles
-- preview-inventory and auction visibility settings
-
-Staff authorization is enforced in Supabase/RLS. Do not hard-code staff passwords or privileged Supabase keys in this repository.
-
-## Build, QA and preview
+## Build / QA
 
 ```powershell
-./BUILD.ps1
-./QA.ps1
-./START_REVIEW.ps1
+.\BUILD.ps1
+.\QA.ps1
+.\START_REVIEW.ps1
 ```
 
 ## Deploy / update GitHub Pages
 
-From this project root:
-
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
 Get-ChildItem -Recurse -Filter *.ps1 | Unblock-File
-./DEPLOY.ps1
+.\DEPLOY.ps1
 ```
 
-The deployment script builds and runs QA before updating the existing repository and GitHub Pages configuration.
+The deploy script rebuilds and reruns QA before updating GitHub Pages.
 
-## Moving from preview stock to real Romeo stock
+## Moving to real Romeo stock
 
-1. Sign in to Staff Control with an authorised account.
-2. Add real vehicles and official photographs.
-3. Verify each vehicle is correct and published.
-4. Use **Hide preview stock** or switch **Preview inventory mode** off after real stock is ready.
-5. Existing real records are not removed by that operation.
+1. Sign in with an authorised staff account.
+2. Add the genuine vehicle and its official images/details.
+3. Verify and publish it.
+4. Hide/remove preview inventory when ready.
+5. The live marketplace, search, finance linking, favourites, comparison and Ask Romeo read the current inventory rather than requiring a rebuild.
+
+## Important security rule
+
+Only browser-safe project configuration belongs in the frontend. Never commit service-role keys, database passwords or staff passwords.

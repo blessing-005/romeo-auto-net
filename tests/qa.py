@@ -3,9 +3,9 @@ import json,re,sys
 root=Path(__file__).resolve().parents[1]; site=root/'docs'
 required=[
  'index.html','inventory.html','vehicle.html','favourites.html','finance.html','trade-in.html','contact.html','about.html',
- 'auctions.html','account.html','compare.html','admin.html','manifest.webmanifest','sw.js',
+ 'auctions.html','account.html','compare.html','news.html','article.html','faq.html','admin.html','manifest.webmanifest','sw.js',
  'assets/css/styles.css','assets/js/site.js','assets/js/admin-app.js','assets/js/pwa.js','assets/data/inventory-fallback.json',
- 'assets/brand/logo-primary.svg','assets/brand/logo-light.svg','favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable-512.png'
+ 'assets/brand/logo-primary.svg','assets/brand/logo-light.svg','assets/brand/logo-original-clean.png','assets/brand/hero-romeo.webp','favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable-512.png'
 ]
 errors=[f'missing {x}' for x in required if not (site/x).exists()]
 for f in site.rglob('*.html'):
@@ -44,6 +44,23 @@ else:
  for d in demo.iterdir():
   if d.is_dir() and (d/'cover.webp').exists() and (d/'detail.webp').exists(): pairs+=1
  if pairs<36: errors.append(f'demo vehicle media pairs: expected >=36, found {pairs}')
+
+# 2026 refinement acceptance markers.
+for token,label in [
+ ('renderHomeBanners','live homepage banners'),('renderNews','public news'),('renderArticle','public article pages'),('setupAuctionRealtime','live auction refresh'),
+ ('data-inline-finance','vehicle-level finance calculator'),('Place bid','customer auction wording'),('assistant-followup','continuous Ask Romeo conversation')]:
+ if token not in js: errors.append(f'site.js: {label} missing')
+for token,label in [
+ ('notification_preferences','notification controls'),('audit_logs','persistent audit log'),('site_banners','banner management'),('blog_posts','content management'),
+ ('downloadPDF','branded PDF export'),('downloadCSV','CSV export'),('downloadXLS','Excel-compatible export'),('data-global-search','global search'),('profile_photo','profile photo upload')]:
+ if token not in admin: errors.append(f'admin-app.js: {label} missing')
+for page in ('index.html','auctions.html','account.html','news.html','faq.html'):
+ text=(site/page).read_text(encoding='utf-8').lower()
+ for forbidden in ('preview auction','preview bidding','live supabase catalogue'):
+  if forbidden in text: errors.append(f'{page}: internal customer wording {forbidden!r}')
+finance=(site/'finance.html').read_text(encoding='utf-8')
+if 'data-finance-calc' not in finance or '>Calculate<' not in finance: errors.append('finance.html: Calculate control missing')
+if 'news.html' not in (site/'sw.js').read_text(encoding='utf-8') or 'faq.html' not in (site/'sw.js').read_text(encoding='utf-8'): errors.append('sw.js: new public pages not cached')
 
 result={'project':root.name,'status':'PASS' if not errors else 'FAIL','checks':len(required)+len(list(site.rglob('*.html'))),'errors':errors}
 (root/'qa').mkdir(exist_ok=True);(root/'qa'/'QA_RESULTS.json').write_text(json.dumps(result,indent=2)+'\n', encoding='utf-8')

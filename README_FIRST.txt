@@ -1,4 +1,4 @@
-ROMEO AUTO NET — 2026 MARKETPLACE / PWA / STAFF CONTROL
+ROMEO AUTO NET — FINAL 2026 MARKETPLACE / PWA / DEALER OPERATING CONSOLE
 
 DEPLOY
 1. Extract this ZIP.
@@ -11,24 +11,53 @@ DEPLOY
 
 STAFF LOGIN
 - Open /admin.html after deployment.
-- Only emails already authorised in the live backend can become staff.
-- On first use, choose "First authorised setup" to create the Auth account for that authorised email.
+- Only authorised staff emails can receive staff access.
 - No staff password is included in this ZIP.
-- Administrators can add/remove staff emails and change editor/admin roles from Staff Control.
-- The protected owner staff record cannot be removed or demoted through the admin UI/database policy.
+- Administrators can add/remove staff emails and change permitted roles.
+- Protected owner access cannot be removed/demoted through normal staff controls.
 
-PREVIEW INVENTORY
-- Live Supabase currently contains 50 published preview vehicles across model years 2015–2026.
-- Preview inventory is separated by the internal demo_seed flag.
-- Load real Romeo stock from Staff Control, then use "Hide preview stock" or disable Preview inventory mode.
+CURRENT LIVE REVIEW STATE
+- 50 published removable preview vehicles, model years 2015–2026.
+- 2 published auction events with 12 lots.
+- Preview/test auction bids were cleared before final packaging: bidding starts at 0 and changes only when a real accepted bid is stored.
+- Realtime publication is enabled for the operational tables used by inventory, auctions, notifications and staff activity.
 
-AUCTIONS
-- The included auction events and bids are for private product demonstration.
-- Do not treat preview bids as legally binding commercial auctions until Romeo approves its final auction terms, bidder verification and payment process.
+ADMIN FEATURES
+- collapsible icon-first sidebar
+- live dashboard KPIs and charts
+- global search
+- inventory CRUD and image management
+- auction management
+- enquiries, finance and trade-ins
+- staff/access controls
+- News & Guides content management
+- persistent audit log
+- notification centre and preferences
+- banner management (up to configured limit; currently 10)
+- media-usage meter and capacity warnings
+- branded PDF plus CSV / JSON / Excel-compatible exports
+- reports and filtered exports
+- profile initials/photo presentation
 
-PWA
-- The site is installable with Romeo-branded launcher/touch icons and standalone display on supported devices.
+CUSTOMER FEATURES
+- live vehicle marketplace
+- vehicle galleries, search, filters, favourites and comparison
+- vehicle-linked finance calculator and enquiry
+- trade-in / sell enquiry
+- live auctions with authenticated bidding
+- Ask Romeo conversational inventory guidance
+- FAQ and News & Guides
+- installable Romeo-branded PWA
+
+PWA / BRAND
+- Original Romeo Auto Net identity is used for the primary logo family and installed app icon set.
+- The PWA uses standalone display on supported devices.
 
 SECURITY
-- Frontend files contain only the browser-safe Supabase project configuration.
-- Never add a service-role key, database password or staff password to frontend files.
+- Frontend files contain only browser-safe project configuration.
+- Never add service-role keys, database passwords or staff passwords to frontend files.
+
+QA
+- Production build PASS.
+- Automated QA PASS: 47 checks, 0 errors.
+- Image integrity PASS: 155 files, 0 corrupt.
