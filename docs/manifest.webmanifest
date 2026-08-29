@@ -1,0 +1,24 @@
+{
+  "name": "ROMEO AUTO NET",
+  "short_name": "ROMEO",
+  "description": "Where cars find homes — browse vehicles, auctions, saved cars and enquiries.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "background_color": "#090b0d",
+  "theme_color": "#090b0d",
+  "orientation": "any",
+  "categories": ["automotive", "shopping", "business"],
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Browse Cars","short_name":"Browse","url":"./inventory.html","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
+    {"name":"Romeo Auctions","short_name":"Auctions","url":"./auctions.html","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
+    {"name":"Sell or Trade In","short_name":"Sell","url":"./trade-in.html","icons":[{"src":"icon-192.png","sizes":"192x192"}]}
+  ]
+}
